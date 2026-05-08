@@ -1,17 +1,11 @@
-KERNELDIR=/lib/modules/`uname -r`/build
+KERNELDIR=/lib/modules/$(shell uname -r)/build
 
-# This the the Makefile for the device driver (not your demonstration program)
+BASENAME=device_driver
 
-#Change the base name here to your module file name - no extension
-BASENAME=helloworld
-
-
-MODULES = $(BASENAME).ko 
-obj-m += $(BASENAME).o 
+obj-m += $(BASENAME).o
 
 all:
 	make -C $(KERNELDIR) M=$(PWD) modules
 
 clean:
 	make -C $(KERNELDIR) M=$(PWD) clean
-
