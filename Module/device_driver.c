@@ -153,5 +153,3 @@ module_exit(device_exit);
 MODULE_LICENSE("GPL");
 MODULE_AUTHOR("Leslie Raya");
 MODULE_DESCRIPTION("Simple encryption device driver");
-```
-
